@@ -1,10 +1,35 @@
-# EXAMEN FINAL JULIO-25
-   # REGULAR COMPLETO
-   ## TODAS LAS TECNICATURAS
-   
-   ## Reporte de Microeconomía Provincial: Misiones.
+La normativa argentina aplicable a una planta agroindustrial como Yerbatera Tres Fronteras SRL combina la **Ley 19.587** (condiciones de higiene y seguridad), el **Decreto 351/79** (su reglamentación técnica) y la **Ley 24.557** (prevención y reparación de riesgos del trabajo). Estas normas obligan a identificar, controlar y documentar los riesgos de cada etapa del proceso de elaboración y envasado de yerba mate. [argentina.gob](https://www.argentina.gob.ar/normativa/nacional/norma-17612/texto)
 
-   * Se incluye Reporte de Análisis Microeconómico para la provincia de Misiones.
-           
-   ### Se adjunta el Reporte de Microeconomía Provincial
-   [[Reporte_Micro_Misiones](https://docs.google.com/document/d/1n48t2SxmgsC-nAmMx8RMliPuHYFuAQdNQzHNbtzGnG0/edit?usp=sharing)]
+## Marco normativo aplicable
+
+| Norma | Alcance aplicable a la planta | Obligación concreta para Yerbatera Tres Fronteras SRL | Fuente |
+|---|---|---|---|
+| **Ley 19.587 – Higiene y Seguridad en el Trabajo** | Establece las condiciones mínimas de higiene y seguridad en todos los lugares de trabajo del territorio argentino. | Debe asegurar ambientes de trabajo sanos y seguros, prevenir accidentes y enfermedades profesionales, y adoptar medidas sanitarias, precautorias y de tutela para el personal.  [argentina.gob](https://www.argentina.gob.ar/normativa/nacional/norma-17612/texto) |  [argentina.gob](https://www.argentina.gob.ar/normativa/nacional/norma-17612/texto) |
+| **Decreto 351/79 – Reglamentación de la Ley 19.587** | Desarrolla técnicamente la ley mediante ocho anexos: condiciones generales de higiene y seguridad, ambientes de trabajo, instalaciones, equipos, protección personal, señalización, emergencias y otros aspectos. | Debe aplicar los requisitos técnicos a secaderos, molinos, mezcladoras, cintas transportadoras, envasadoras, paletizado, depósitos y áreas de carga; además, mantener instalaciones, máquinas y EPP en condiciones seguras.  [argentina.gob](https://www.argentina.gob.ar/normativa/nacional/decreto-351-1979-32030/actualizacion) |  [argentina.gob](https://www.argentina.gob.ar/normativa/nacional/decreto-351-1979-32030/actualizacion) |
+| **Ley 24.557 – Riesgos del Trabajo** | Regula la prevención de riesgos laborales y la reparación de daños derivados del trabajo. | Debe afiliar al personal a una ART, informar los riesgos específicos del puesto, capacitar al personal, implementar medidas preventivas y registrar/investigar incidentes y accidentes.  [argentina.gob](https://www.argentina.gob.ar/normativa/nacional/27971/texto) |  [argentina.gob](https://www.argentina.gob.ar/normativa/nacional/27971/texto) |
+
+## Riesgos del proceso y prevención
+
+| Etapa del proceso | Riesgo identificado | Consecuencia potencial | Medida preventiva | Norma / respaldo normativo |
+|---|---|---|---|---|
+| Recepción y acopio de hoja verde | Caídas por superficies húmedas, golpes con vehículos, atropamientos, sobreesfuerzo por manipulación manual. | Lesiones musculoesqueléticas, contusiones, fracturas. | Señalización, orden y limpieza, delimitación de vías peatonales y vehiculares, uso de carros o elementos de asistencia, capacitación en levantamiento seguro. | Ley 19.587 y Decreto 351/79.  [argentina.gob](https://www.argentina.gob.ar/normativa/nacional/norma-17612/texto) |
+| Secado / barbacuá | Exposición a calor, humo, gases de combustión, incendio, quemaduras y estrés térmico. | Quemaduras, intoxicación por monóxido de carbono, incendio, golpe de calor. | Ventilación, mantenimiento de hornos y conductos, detección de gases, extintores, control de temperatura, pausas e hidratación, EPP térmico. | Decreto 351/79, condiciones de higiene y seguridad en ambientes de trabajo.  [argentina.gob](https://www.argentina.gob.ar/normativa/nacional/decreto-351-1979-32030/actualizacion) |
+| Molienda y trituración | Atrapamiento, corte, proyección de partículas, ruido, polvo orgánico. | Amputaciones, lesiones oculares, pérdida auditiva, irritación respiratoria. | Resguardos fijos en partes móviles, parada de emergencia, bloqueo y etiquetado en intervenciones, protección auditiva y ocular, aspiración/control de polvo. | Decreto 351/79, protección de máquinas y equipos.  [argentina.gob](https://www.argentina.gob.ar/normativa/nacional/decreto-351-1979-32030/actualizacion) |
+| Tamizado y mezclado | Exposición a polvo de yerba, alergias, irritación respiratoria, resbalones por derrames. | Enfermedad respiratoria, dermatitis, caídas. | Extracción localizada de polvo, mascarillas adecuadas, limpieza programada, ventilación, capacitación en manejo de polvos orgánicos. | Ley 19.587 y Decreto 351/79.  [argentina.gob](https://www.argentina.gob.ar/normativa/nacional/norma-17612/texto) |
+| Envasado en bolsas de 500 g | Atrapamiento en envasadora, cortes, ruido, movimientos repetitivos, fatiga visual. | Laceraciones, atrapamiento de dedos, trastornos musculoesqueléticos. | Resguardos, enclavamientos, parada de emergencia, rotación de tareas, pausas, mantenimiento preventivo, EPP. | Decreto 351/79, seguridad de máquinas.  [argentina.gob](https://www.argentina.gob.ar/normativa/nacional/decreto-351-1979-32030/actualizacion) |
+| Paletizado y depósito | Caída de cargas, golpes por autoelevador, sobreesfuerzo, caídas a distinto nivel. | Fracturas, aplastamiento, lesiones por manipulación de cargas. | Estibas estables, delimitación de zonas, capacitación de operadores, uso de elementos de elevación, señalización de tránsito interno. | Ley 19.587 y Decreto 351/79.  [argentina.gob](https://www.argentina.gob.ar/normativa/nacional/norma-17612/texto) |
+| Carga y despacho hacia Posadas–Encarnación | Golpes, atrapamientos, caídas desde altura, tránsito de vehículos, fatiga. | Lesiones graves, accidentes de tránsito, daños a terceros. | Procedimiento de carga segura, calzado y ropa de alta visibilidad, control de vehículos, descansos, supervisión. | Ley 19.587, Decreto 351/79 y Ley 24.557.  [argentina.gob](https://www.argentina.gob.ar/normativa/nacional/norma-17612/texto) |
+| Incendio / emergencia | Fuego, explosión de polvo, falla eléctrica, evacuación deficiente. | Muertes, lesiones masivas, pérdida de instalaciones. | Plan de emergencias, extintores, salidas señalizadas, simulacros, mantenimiento eléctrico, control de polvo acumulado. | Decreto 351/79, emergencias y protección contra incendios.  [argentina.gob](https://www.argentina.gob.ar/normativa/nacional/decreto-351-1979-32030/actualizacion) |
+| Accidente / enfermedad laboral | Falta de ART, falta de capacitación, falta de registro de incidentes. | Incumplimiento legal, sanciones, falta de cobertura al trabajador. | Afiliación a ART, capacitación periódica, registro de accidentes, investigación de causas, medidas correctivas. | Ley 24.557.  [argentina.gob](https://www.argentina.gob.ar/normativa/nacional/27971/texto) |
+
+## Punto clave para el dossier
+
+La empresa debe tratar la seguridad como parte del diseño del proceso, no como un control posterior: cada riesgo debe tener un responsable, una medida preventiva, un EPP asociado cuando corresponda, un registro de capacitación y un procedimiento de emergencia. La Ley 19.587 fija el marco general, el Decreto 351/79 detalla los requisitos técnicos y la Ley 24.557 obliga a prevenir y reparar los daños derivados del trabajo. [argentina.gob](https://www.argentina.gob.ar/normativa/nacional/norma-17612/texto)
+
+## Fuente verificada
+
+- Ley 19.587: [https://www.argentina.gob.ar/normativa/nacional/norma-17612/texto](https://www.argentina.gob.ar/normativa/nacional/norma-17612/texto) [argentina.gob](https://www.argentina.gob.ar/normativa/nacional/norma-17612/texto)
+- Decreto 351/79: [https://www.argentina.gob.ar/normativa/nacional/decreto-351-1979-32030/actualizacion](https://www.argentina.gob.ar/normativa/nacional/decreto-351-1979-32030/actualizacion) [argentina.gob](https://www.argentina.gob.ar/normativa/nacional/decreto-351-1979-32030/actualizacion)
+- Ley 24.557: [https://www.argentina.gob.ar/normativa/nacional/27971/texto](https://www.argentina.gob.ar/normativa/nacional/27971/texto) [argentina.gob](https://www.argentina.gob.ar/normativa/nacional/27971/texto)
+
+Si querés, en el próximo paso puedo convertir esta tabla en el formato exacto para insertar en la planilla de respaldo del dossier.
